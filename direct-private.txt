@@ -4,3 +4,4 @@ spaceship.com
 cip.cc
 ghcr.io
 cn.pool.ntp.org
+xiaomai.video
