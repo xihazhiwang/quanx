@@ -1,9 +1,9 @@
 payload:
-  - xinxinghr.com
-  - hrxinxing.cn
-  - spaceship.com
-  - cip.cc
-  - ghcr.io
-  - cn.pool.ntp.org
-  - xiaomai.video
-  - newapi.easy-dotnet.com
+  - DOMAIN-SUFFIX,xinxinghr.com
+  - DOMAIN-SUFFIX,hrxinxing.cn
+  - DOMAIN-SUFFIX,spaceship.com
+  - DOMAIN-SUFFIX,cip.cc
+  - DOMAIN-SUFFIX,ghcr.io
+  - DOMAIN-SUFFIX,cn.pool.ntp.org
+  - DOMAIN-SUFFIX,xiaomai.video
+  - DOMAIN,newapi.easy-dotnet.com
