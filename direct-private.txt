@@ -1,9 +1,9 @@
 payload:
-  - "xinxinghr.com"
-  - "hrxinxing.cn"
-  - "spaceship.com"
-  - "cip.cc"
-  - "ghcr.io"
-  - "cn.pool.ntp.org"
-  - "xiaomai.video"
-  - "newapi.easy-dotnet.com"
+  - xinxinghr.com
+  - hrxinxing.cn
+  - spaceship.com
+  - cip.cc
+  - ghcr.io
+  - cn.pool.ntp.org
+  - xiaomai.video
+  - newapi.easy-dotnet.com
