@@ -1,10 +1,9 @@
-domain:xinxinghr.com
-domain:hrxinxing.cn
-domain:spaceship.com
-domain:cip.cc
-domain:ghcr.io
-domain:cn.pool.ntp.org
-# 人人影视/TufaTV
-domain:xiaomai.video
-# 一个大西瓜中转站
-domain:newapi.easy-dotnet.com
+payload:
+  - "xinxinghr.com"
+  - "hrxinxing.cn"
+  - "spaceship.com"
+  - "cip.cc"
+  - "ghcr.io"
+  - "cn.pool.ntp.org"
+  - "xiaomai.video"
+  - "newapi.easy-dotnet.com"
